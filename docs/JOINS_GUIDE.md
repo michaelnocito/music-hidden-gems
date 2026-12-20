@@ -1,7 +1,7 @@
 # Joins, Explained From Zero
 
 A standalone guide for beginners. No prior join knowledge assumed, but by the end
-this covers everything a working analyst actually uses: what joins are, the keys
+this covers everything people who work with data actually use: what joins are, the keys
 they run on, every join type, and how the industry structures data around them.
 
 ## 1. The problem joins solve
@@ -66,7 +66,7 @@ all of data work. The foreign key always lives on the "many" side.
 
 A foreign key is a *promise*: every `customer_id` in `orders` should exist in
 `customers`. Formal databases can enforce that promise and reject bad rows.
-Real-world analyst data (CSV downloads, API pulls) enforces nothing, so part of
+Real-world data (CSV downloads, API pulls) enforces nothing, so part of
 the job is *checking* how well the promise holds. That check is called measuring
 the **match rate**, and broken promises (an order pointing at a customer that
 does not exist) are called **orphans**.
@@ -158,7 +158,7 @@ column uniquely identifies the real-world thing, the pairing rule uses as many
 columns as it takes; that set is called a compound (or composite) key.
 
 **RIGHT JOIN** - mirror image of LEFT (keep every right-side row). Rarely written
-in practice; analysts just reorder the tables and use LEFT. SQLite does not even
+in practice; people just reorder the tables and use LEFT. SQLite does not even
 support it (nor FULL) in older versions.
 
 **FULL OUTER JOIN** - keep everything from both sides, NULLs where either lacked
@@ -179,7 +179,7 @@ employee row to their manager's row in the same employees table.
   (sales, plays, clicks) joined out to dimension tables (stores, dates,
   products). Most production dashboards are one fact table + several joins.
 - **Text keys are second-class but common.** Clean systems join on ID numbers.
-  Analysts stitching together outside sources (a chart CSV and an API pull)
+  Anyone stitching together outside sources (a chart CSV and an API pull)
   often have only names and titles. Text keys are messy ("Beyonce" vs
   "Beyoncé", "(Remastered)" suffixes), so real work normalizes the text
   (LOWER, TRIM, stripping punctuation) and then MEASURES the match rate before

@@ -55,5 +55,5 @@ The gap between your prediction and the result is where the learning is.
 The real graduation exercise: pick a question this README never asked,
 write the query yourself, and add your finding to your own fork's README
 with one sentence on why the threshold you picked is defensible. That last
-sentence — defending a number — is the analyst skill everything here has
+sentence — defending a number — is the data skill everything here has
 been building toward.

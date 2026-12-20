@@ -1,4 +1,4 @@
-# Why Analysts Interrogate Data Before Analyzing It
+# Why We Interrogate Data Before Analyzing It
 
 You have a dataset and a question you can't wait to ask it. This page is about
 the discipline of NOT asking it yet, what the industry calls the work, why it

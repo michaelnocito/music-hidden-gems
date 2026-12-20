@@ -1,8 +1,8 @@
-# Get a Last.fm API Key (and Why APIs Matter to Analysts)
+# Get a Last.fm API Key (and Why APIs Matter for Data Work)
 
 The chart data in this project came from a CSV file someone else prepared. The
 listener data comes from a live API, which is how a huge share of real-world
-analyst data arrives. This doc gets you from zero to a working key in about
+business data arrives. This doc gets you from zero to a working key in about
 five minutes, and explains each idea along the way.
 
 ## What an API is
