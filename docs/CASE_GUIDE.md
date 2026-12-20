@@ -18,7 +18,7 @@ below is skipped. If no test passes, the ELSE value is the result (and if
 there is no ELSE, the result is NULL).
 
 The multi-branch form above has an official name: a **searched CASE
-expression**. Analysts informally call the shape a **CASE ladder**: a stack of
+expression**. People informally call the shape a **CASE ladder**: a stack of
 WHEN/THEN rungs. If you know other programming languages, it is the same idea
 as an if / else-if / else chain or a switch statement.
 
